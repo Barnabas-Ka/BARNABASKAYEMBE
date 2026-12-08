@@ -5,6 +5,10 @@ import org.junit.Test
 class Exercice2Test {
     @Test
     fun runExercice2() {
-        main()
+             main()
     }
+}
+
+fun main() {
+    // TODO: Implement Exercice 2 solution
 }
