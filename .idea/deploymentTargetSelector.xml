@@ -42,7 +42,7 @@
       </SelectionState>
       <SelectionState runConfigName="main">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-12-01T15:26:46.101782800Z">
+        <DropdownSelection timestamp="2026-12-08T15:40:38.615649800Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\LABO UOM2\.android\avd\Medium_Phone.avd" />

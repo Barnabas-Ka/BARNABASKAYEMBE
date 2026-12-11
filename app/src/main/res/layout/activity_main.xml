@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
@@ -9,7 +10,14 @@
         android:id="@+id/studentName"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Student Name" />
+        android:alpha="2"
+        android:hint="Student Name"
+        android:rotation="0"
+        android:rotationX="0"
+        android:rotationY="0"
+        android:visibility="visible"
+        tools:text="25"
+        tools:visibility="visible" />
 
     <EditText
         android:id="@+id/subject"
@@ -34,7 +42,7 @@
         android:id="@+id/studentList"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1"
-        android:layout_marginTop="16dp" />
+        android:layout_marginTop="16dp"
+        android:layout_weight="1" />
 
 </LinearLayout>
